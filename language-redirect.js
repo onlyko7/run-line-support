@@ -1,6 +1,6 @@
 (() => {
   // 지원하는 언어 코드와 페이지 경로를 한곳에서 관리한다.
-  const supportedLanguages = ["ko", "en", "ja"];
+  const supportedLanguages = ["ko", "en", "ja", "es"];
   const scriptUrl = document.currentScript?.src;
   const siteBase = new URL("./", scriptUrl);
   const query = new URLSearchParams(window.location.search);
@@ -17,7 +17,7 @@
     ? requestedLanguage
     : browserPreference || "en";
 
-  // 한국어 페이지는 루트에 있으므로, 선택 결과가 영어 또는 일본어일 때 대응 페이지로 이동한다.
+  // 한국어 페이지는 루트에 있으므로, 선택 결과가 다른 언어일 때 대응 페이지로 이동한다.
   if (selectedLanguage !== "ko") {
     const isPrivacyPage = window.location.pathname.endsWith("/privacy.html");
     const destination = new URL(
