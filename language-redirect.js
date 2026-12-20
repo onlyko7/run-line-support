@@ -1,6 +1,6 @@
 (() => {
   // 지원하는 언어 코드와 페이지 경로를 한곳에서 관리한다.
-  const supportedLanguages = ["ko", "en", "ja", "es"];
+  const supportedLanguages = ["ko", "en", "ja", "es", "tr", "th"];
   const scriptUrl = document.currentScript?.src;
   const siteBase = new URL("./", scriptUrl);
   const query = new URLSearchParams(window.location.search);

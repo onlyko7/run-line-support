@@ -2,10 +2,12 @@
 
 GitHub Pages로 배포할 정적 사이트 파일입니다.
 
-GitHub Pages의 배포 원본은 이 `github-pages/` 폴더로 지정합니다. 상위 `dist/` 폴더는 이전 초안이므로 배포 원본으로 사용하지 않습니다.
+GitHub Pages의 배포 원본은 이 저장소의 `main` 브랜치 루트입니다.
 
-- `index.html`: 앱 지원 및 사용 안내
-- `privacy.html`: 개인정보 처리방침
+- `index.html`, `privacy.html`: 한국어 지원 페이지와 개인정보 처리방침
+- `en/`, `ja/`, `es/`, `tr/`, `th/`: 영어·일본어·스페인어·튀르키예어·태국어 페이지(각 폴더에 `index.html`, `privacy.html`)
+- `language-redirect.js`: 루트 진입 시 브라우저 언어에 맞는 페이지로 이동
+- `requirements.md`: 서포트 페이지 요구사항정의서
 - `styles.css`: 공통 스타일
 - `run-line-app.jpg`: 서포트 페이지 대표 이미지
 
